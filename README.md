@@ -9,7 +9,7 @@
 
 ### 💡 About Me
 
-- 📖 I’m learning **Reinforcment Learning, Transformers, and LLMs**
+- 📖 I’m Explore in field of **Reinforcment Learning, Transformers, and LLMs**
 - 🎓 **UGM** Alumni
 - 💬 Ask me about **Python, AI, and Open Source**
 - 🎈  I started coding in **2nd year of college**. A bit late, but I gave it my all and I’m still learning
