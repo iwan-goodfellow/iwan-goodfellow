@@ -32,14 +32,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=iwan-goodfellow&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=iwan-goodfellow&layout=compact&theme=radical)](https://github.com/iwan-goodfellow)
-
----
-
 ### 📫 Let's Connect!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ridwan-akmal/)
