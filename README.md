@@ -9,8 +9,8 @@
 
 ### 💡 About Me
 
-- 📖 I’m Explore in field of **Reinforcment Learning, LLM, and Optimization theory**
-- 🎓 **UGM** Alumni
+- 📖 I’m Explore in field of **LLM, Reinforcment Learning and EffLearn Method**
+- 🎓 **UGM** Alum
 - 💬 Ask me about **Python, AI, and Open Source**
 - 🎈  I started coding in **2nd year of college**. A bit late, but I gave it my all and I’m still learning
 
@@ -27,7 +27,6 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff&style=for-the-badge)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=fff&style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 ---
@@ -36,5 +35,5 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ridwan-akmal/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/ridwanakmal)
-
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://ridwan-space.medium.com/)
 ---
