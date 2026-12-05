@@ -16,7 +16,7 @@
 - 📖 I'm interested in **Large Language Models, Parameter-Efficient Learning, and Multilingual NLP**.
 - 🎓 **UGM** Alumnus.
 - 💬 Ask me about **Machine Learning, Deep Learning, and NLP**.
-- 🎈 I started coding in my **second year of college**. A bit late, but I gave it my all, and I'm still learning.
+- 🎈 I started coding in my **2nd year of college**. A bit late, but I gave it my all, and I'm still learning.
 
 ---
 
